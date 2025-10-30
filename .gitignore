@@ -6,3 +6,20 @@ node_modules
 # CDK asset staging directory
 .cdk.staging
 cdk.out
+
+# CDK context & build artifacts
+cdk.out
+cdk.context.json
+*.log
+
+# Node modules
+node_modules/
+
+# Python cache
+__pycache__/
+
+# OS files
+.DS_Store
+
+# TypeScript build
+dist/
